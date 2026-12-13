@@ -88,6 +88,20 @@ Requirements:
 - Red Dead Redemption PC installed (tested with `RDR.exe` 1.0.40.49078035).
 - No other `d3d12.dll` in the game folder.
 
+### Prebuilt release (easiest)
+
+Download the zip from
+[Releases](https://github.com/developeranxpy1/rdr1-patches-for-intelhd530/releases),
+extract it anywhere and run:
+
+```bat
+install.bat "D:\Games\Red Dead Redemption"
+```
+
+`install.bat` refuses to run without `RDR.exe`, keeps a timestamped `.bak` of
+any existing `d3d12.dll`, and works in place if you drop the files straight
+into the game folder. `uninstall.bat` removes the patch again.
+
 ### Scripted
 
 ```powershell
@@ -175,8 +189,8 @@ dist\d3d12.dll              prebuilt proxy (rename to d3d12.dll when installing)
 src\proxy.c                 proxy source
 src\proxy.def               export table (ordinals 99-117)
 scripts\build.ps1|build.sh  build helper
-scripts\install.ps1         install into the game folder
-scripts\uninstall.ps1       remove from the game folder
+scripts\install.ps1|.bat    install into the game folder
+scripts\uninstall.ps1|.bat  remove from the game folder
 tests\device_test.c         device / heap / placed-resource smoke test
 tests\depth_test.c          two committed depth textures
 tests\clear_value_test.c    typeless clear-value regression test

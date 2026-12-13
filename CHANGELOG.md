@@ -17,3 +17,4 @@ First public release.
   `RDR_D3D12_LOG=0`.
 - Verified playable on Intel HD Graphics 530 (driver 31.0.101.2115,
   Windows 11 10.0.26300) at 1280x720 Low.
+- One-click `install.bat` / `uninstall.bat` and a prebuilt release zip.
