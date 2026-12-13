@@ -1,0 +1,10 @@
+*.log
+*.dmp
+*.pdb
+*.lib
+*.bak
+*.bak-*
+*.exe
+obj/
+out/
+.vs/
